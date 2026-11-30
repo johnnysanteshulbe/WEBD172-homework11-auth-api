@@ -164,13 +164,52 @@ Authorization: Bearer YOUR_TOKEN_HERE
 A valid token should return the user's profile without the password field.
 
 ```json
-{}
+{
+  "user": {
+    "_id": "6b0d160f844c2b729c6eef32",
+    "name": "Johnny-Sante Shulbe",
+    "email": "johnny@example.com",
+    "__v": 0
+  }
+}
 ```
 
 ```json
-{}
+{
+  "user": {
+    "_id": "6b0d1666844c2b729c6eef33",
+    "name": "Alex Smith",
+    "email": "alex@example.com",
+    "__v": 0
+  }
+}
 ```
 
 ```json
-{}
+{
+  "user": {
+    "_id": "6b0d169e844c2b729c6eef34",
+    "name": "Kelly Malcom",
+    "email": "kelly@example.com",
+    "__v": 0
+  }
+}
+```
+
+## create a new repository on the command line
+
+```text
+echo "# WEBD172-homework11-auth-api" >> README.md
+git init
+git add .
+git commit -m "authenticate Token"
+git branch -M main
+git remote add origin https://github.com/johnnysanteshulbe/WEBD172-homework11-auth-api.git
+git push -u origin main
+```
+
+## GitHub repository URL
+
+```text
+https://github.com/johnnysanteshulbe/WEBD172-homework11-auth-api
 ```
